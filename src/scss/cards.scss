@@ -1,0 +1,7 @@
+.weather-card {
+  transition: .25s;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
